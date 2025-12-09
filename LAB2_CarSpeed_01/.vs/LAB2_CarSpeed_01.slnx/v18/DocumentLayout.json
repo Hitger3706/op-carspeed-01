@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MOntee\\LAB2_CarSpeed_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{754279F5-C4CA-4C2D-A0D8-CD40287AD741}|LAB2_CarSpeed_01\\LAB2_CarSpeed_01.csproj|d:\\montee\\lab2_carspeed_01\\lab2_carspeed_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{754279F5-C4CA-4C2D-A0D8-CD40287AD741}|LAB2_CarSpeed_01\\LAB2_CarSpeed_01.csproj|solutionrelative:lab2_carspeed_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 310,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MOntee\\LAB2_CarSpeed_01\\LAB2_CarSpeed_01\\Program.cs",
+              "RelativeDocumentMoniker": "LAB2_CarSpeed_01\\Program.cs",
+              "ToolTip": "D:\\MOntee\\LAB2_CarSpeed_01\\LAB2_CarSpeed_01\\Program.cs",
+              "RelativeToolTip": "LAB2_CarSpeed_01\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:11:00.456Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
